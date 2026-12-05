@@ -12,5 +12,5 @@
 - [ ] Add structured logging to payment module
 - [x] Add health check endpoint
 - [x] Review pull request feedback
-- [ ] Add unit tests for user service
+- [x] Add unit tests for user service
 - [ ] Refactor authentication middleware
