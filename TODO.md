@@ -13,3 +13,4 @@
 - [x] Add health check endpoint
 - [x] Review pull request feedback
 - [ ] Add unit tests for user service
+- [ ] Refactor authentication middleware
