@@ -18,3 +18,4 @@
 - [2026-11-08] Studied CAP theorem and distributed consensus
 - [2026-11-21] Studied database indexing strategies for PostgreSQL
 - [2026-11-25] Reviewed Python decorators and metaclasses
+- [2026-12-18] Explored GitHub Actions reusable workflows
