@@ -15,3 +15,4 @@
 - [x] Add unit tests for user service
 - [ ] Refactor authentication middleware
 - [ ] Add retry logic to external API calls
+- [ ] Optimize slow database query in reports
