@@ -16,3 +16,4 @@ build/
 *.bak
 *.log
 *.pid
+.pytest_cache/
