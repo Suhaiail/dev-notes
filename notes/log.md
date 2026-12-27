@@ -20,3 +20,4 @@
 - [2026-11-25] Reviewed Python decorators and metaclasses
 - [2026-12-18] Explored GitHub Actions reusable workflows
 - [2026-12-22] Practiced backtracking algorithms
+- [2026-12-27] Practiced SQL window functions and CTEs

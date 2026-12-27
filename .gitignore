@@ -18,3 +18,4 @@ build/
 *.pid
 .pytest_cache/
 venv/
+.sass-cache/
