@@ -8,3 +8,4 @@
 - [The Algorithms](https://the-algorithms.com) — Algorithm implementations
 - [Go by Example](https://gobyexample.com) — Hands-on Go tutorials
 - [Awesome Lists](https://github.com/sindresorhus/awesome) — Curated resource lists
+- [Refactoring Guru](https://refactoring.guru) — Design patterns catalog
